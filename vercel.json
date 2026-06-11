@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "api/history.js": {
+      "runtime": "nodejs18.x"
+    }
+  },
+  "routes": [
+    {
+      "src": "/api/history",
+      "dest": "/api/history.js"
+    }
+  ]
+}
